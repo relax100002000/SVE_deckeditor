@@ -49,6 +49,9 @@ Shadowverse EVOLVE（シャドウバース エボルヴ）日文版的組牌器�
 © Cygames, Inc. ©Bushiroad
 
 ## Release note
+20261223 v1.02
+1. search/ 卡片搜尋頁：卡片詳細頁可左右滑切換上一張／下一張(往左滑＝下一張、往右滑＝上一張；短距離、上下或斜向滑動不會切換)
+
 20261223 v1.01
 1. 新增 `search/index.html`：手機版卡片搜尋＋組牌。
 
