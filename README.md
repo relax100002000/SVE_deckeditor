@@ -49,6 +49,9 @@ Shadowverse EVOLVE（シャドウバース エボルヴ）日文版的組牌器�
 © Cygames, Inc. ©Bushiroad
 
 ## Release note
+20261228 v1.05
+1. search/：卡名連到官網卡片頁（含該卡 Q&A）
+
 20261228 v1.04
 1. 禁限卡外框統一樣式（禁止＝紅色實線、制限＝橘色虛線、牌組中不符合構築規則＝紫色虛線）；search/ 外框樣式統一
 

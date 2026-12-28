@@ -394,7 +394,7 @@ function infoTable(c){
 	function r(label, val){ if(val !== '' && val != null) rows.push('<tr><th>' + label + '</th><td>' + val + '</td></tr>'); }
 	function chip(hex, t){ return '<i class="color-chip" style="background:' + hex + '"></i>' + esc(t); }
 	r('卡號', esc(c[ID]));
-	r('卡名', '<b>' + esc(c[NAME]) + '</b>');
+	r('卡名', '<a href="https://shadowverse-evolve.com/cardlist/?cardno=' + encodeURIComponent(c[ID]) + '" target="_blank" rel="noopener" title="官網卡片頁（含 Q&amp;A）"><b>' + esc(c[NAME]) + '</b></a>');
 	r('クラス', chip(CLASS_HEX[c[CLASS]], c[CLASS]));
 	r('種類', esc(kindLabel(c)));
 	r('タイプ', esc(typeList(c).join('・')));
