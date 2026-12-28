@@ -49,6 +49,9 @@ Shadowverse EVOLVE（シャドウバース エボルヴ）日文版的組牌器�
 © Cygames, Inc. ©Bushiroad
 
 ## Release note
+20261228 v1.06
+1. search/：黑暗模式下卡片資料表內的按鈕（如「列出專用卡」「關聯卡」）看不到字，改為淺色底深色字
+
 20261228 v1.05
 1. search/：卡名連到官網卡片頁（含該卡 Q&A）
 
